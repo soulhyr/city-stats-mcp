@@ -24,5 +24,6 @@ def get_service_status() -> dict:
     '''이 통계 서버가 정상인지 확인한다.'''
     return {"status": "ok", "service": "city-statistics", "data_mode": "가상 데이터"}
 
+
 if __name__ == "__main__":
     mcp.run(show_banner=False)
